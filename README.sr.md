@@ -22,13 +22,12 @@ Sajt za male, ciljane popravke postojećeg sajta, sa procenom u šest pitanja ko
 
 Nije svaki problem razlog za redizajn. Nekad treba srediti cenovnik na telefonu, sliku koja usporava stranu ili dugme koje ne radi sa tastature. Web Refresh Studio pomaže da se obim odredi pre prve izmene.
 
-Kinetička kompozicija pomera male, vidljive delove interfejsa, što odgovara ideji sajta: zadržati ono što radi i popraviti ono što pravi stvaran problem. Procena u šest pitanja priprema razgovor o obimu; ne meri sajt i nije automatska ponuda. Kao primer sam uzeo Detailing 016, gde je ključna izmena bio cenovnik po klasama vozila koji se lepo čita na telefonu.
+Kinetička kompozicija pomera male, vidljive delove interfejsa, što odgovara ideji sajta: zadržati ono što radi i popraviti ono što pravi stvaran problem. Procena u šest pitanja priprema razgovor o obimu; ne meri sajt i nije automatska ponuda.
 
 ## Šta sam uradio
 
 - Procena u šest pitanja koja odvaja malu popravku od izmene strukture
 - Strane o prikazu na telefonu, brzini i pristupačnosti
-- Studija o mobilnom cenovniku za Detailing 016
 - Prirodan skrol na telefonu, a uz smanjeno kretanje ništa se ne pomera
 - Obim po problemima nađenim na sajtu, bez opšteg paketa
 

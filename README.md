@@ -22,13 +22,12 @@ A site for small, targeted fixes to an existing website, with a six-question ass
 
 Not every problem calls for a redesign. Sometimes the price list needs fixing on a phone, an image slows the page down or a button cannot be used with a keyboard. Web Refresh Studio helps set the scope before the first change.
 
-A kinetic composition nudges small, visible parts of the interface, which fits the idea of the site: keep what works and fix what causes a real problem. The six-question assessment prepares a conversation about scope; it does not measure the site and it is not an automatic quote. As an example I used Detailing 016, where the key change was a price list by vehicle class that reads well on a phone.
+A kinetic composition nudges small, visible parts of the interface, which fits the idea of the site: keep what works and fix what causes a real problem. The six-question assessment prepares a conversation about scope; it does not measure the site and it is not an automatic quote.
 
 ## What I built
 
 - A six-question assessment that separates a small fix from a structural change
 - Pages on phone layouts, speed and accessibility
-- A case study of the Detailing 016 mobile price list
 - Natural scrolling on phones and no movement with reduced motion
 - Scope based on issues found on the site, without a generic package
 
